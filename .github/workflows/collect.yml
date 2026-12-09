@@ -37,6 +37,9 @@ jobs:
     timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Resolve the latest branch head after acquiring the workflow concurrency slot.
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -74,7 +77,7 @@ jobs:
           git add data/ledger.json dist/index.html
           if ! git diff --cached --quiet; then
             git commit -m 'chore: update mobility intelligence'
-            git push origin HEAD
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Downloadable dashboard
         if: always() && steps.scan.outcome != 'skipped'
