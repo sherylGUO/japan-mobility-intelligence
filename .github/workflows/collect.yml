@@ -1,0 +1,115 @@
+name: Mobility · Collect & Research
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: '起始日 JST YYYY-MM-DD（留空默认最近14个完整自然日）'
+        required: false
+        type: string
+      end:
+        description: '结束日 JST YYYY-MM-DD（留空默认昨天）'
+        required: false
+        type: string
+      search_budget:
+        description: 'Brave API 最大请求数；0=不使用付费/限额搜索，先验收免费任务'
+        default: '0'
+        required: true
+        type: string
+      edinet_days:
+        description: 'EDINET 每次最多补查天数（需密钥）'
+        default: '7'
+        required: true
+        type: string
+      source:
+        description: '仅调试指定信源 ID（可空，空=全部）'
+        required: false
+        type: string
+  schedule:
+    - cron: '17 23,9 * * *' # 08:17 / 18:17 JST; GitHub schedules can be delayed
+permissions:
+  contents: write
+concurrency:
+  group: mobility-ledger
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: python -m pip install -r requirements.txt
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Collect and build
+        id: scan
+        continue-on-error: true
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+          INPUT_START: ${{ inputs.start }}
+          INPUT_END: ${{ inputs.end }}
+          INPUT_BUDGET: ${{ inputs.search_budget }}
+          INPUT_EDINET_DAYS: ${{ inputs.edinet_days }}
+          INPUT_SOURCE: ${{ inputs.source }}
+          DAILY_SEARCH_BUDGET: ${{ vars.DAILY_SEARCH_BUDGET }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          args=()
+          if [[ -n "$INPUT_START" ]]; then args+=(--start "$INPUT_START"); fi
+          if [[ -n "$INPUT_END" ]]; then args+=(--end "$INPUT_END"); fi
+          if [[ -n "$INPUT_SOURCE" ]]; then args+=(--source "$INPUT_SOURCE"); fi
+          if [[ "$EVENT_NAME" == 'schedule' ]]; then budget="${DAILY_SEARCH_BUDGET:-0}"; else budget="${INPUT_BUDGET:-0}"; fi
+          args+=(--search-budget "$budget" --edinet-days "${INPUT_EDINET_DAYS:-7}")
+          python collector.py "${args[@]}"
+      - name: Save persistent ledger and dashboard
+        if: always() && steps.scan.outcome != 'skipped'
+        run: |
+          test -s data/ledger.json && test -s dist/index.html
+          git config user.name 'mobility-monitor[bot]'
+          git config user.email 'mobility-monitor[bot]@users.noreply.github.com'
+          git add data/ledger.json dist/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: update mobility intelligence'
+            git push origin HEAD
+          fi
+      - name: Downloadable dashboard
+        if: always() && steps.scan.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobility-dashboard
+          path: dist/index.html
+          if-no-files-found: error
+          retention-days: 14
+      - name: Flag complete collection failure
+        if: steps.scan.outcome != 'success'
+        run: exit 1
+
+  publish:
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Download current dashboard
+        uses: actions/download-artifact@v4
+        with:
+          name: mobility-dashboard
+          path: public
+      - name: Package Pages site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - name: Publish dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
