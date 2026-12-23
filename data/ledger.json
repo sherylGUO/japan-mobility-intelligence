@@ -19,7 +19,7 @@
       "review": "seed_checked",
       "origin": "manual_seed",
       "first_seen": "2026-12-10（JST，人工检索）",
-      "last_seen": "2026-12-23T01:57:08+09:00",
+      "last_seen": "2026-12-23T12:23:44+09:00",
       "id": "3d2f7dff7570aed3703fa53d",
       "revision_count": 0,
       "scan_signature": "2178170aaadf1eaad5689bec3f698008f801d84f081d2ff9297e3beceeb4cc9c",
@@ -268,7 +268,7 @@
       "published": "2026-12-09",
       "date_source": "article metadata/time",
       "original_title": "加藤浩次リポーターが『GO』に関するニュースをお届け! 「GO!号!外!」最新シリーズは「自動運転タクシー始動へ 篇」 │ タクシーが呼べるアプリGO 《ゴー》 │ GO株式会社",
-      "last_seen": "2026-12-23T01:57:09+09:00",
+      "last_seen": "2026-12-23T12:23:45+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -542,7 +542,7 @@
       "published": "2026-12-10",
       "date_source": "article metadata/time",
       "original_title": "全国47都道府県でサービスを展開 | DiDiモビリティジャパン株式会社",
-      "last_seen": "2026-12-23T01:57:24+09:00",
+      "last_seen": "2026-12-23T12:24:02+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -664,7 +664,7 @@
       "published": "2026-12-10",
       "date_source": "article metadata/time",
       "original_title": "Uber Japan、「国内移動・旅行トレンドレポート2026」を初公開",
-      "last_seen": "2026-12-23T01:57:15+09:00",
+      "last_seen": "2026-12-23T12:23:53+09:00",
       "origin": "auto",
       "review": "pending",
       "category": null,
@@ -692,7 +692,7 @@
       "published": "2026-12-11",
       "date_source": "article metadata/time",
       "original_title": "バス協調・共創プラットフォームひろしまと連携し実証実験を開始 | DiDiモビリティジャパン株式会社",
-      "last_seen": "2026-12-23T01:57:23+09:00",
+      "last_seen": "2026-12-23T12:24:01+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -748,7 +748,7 @@
       "published": "2026-12-11",
       "date_source": "article metadata/time",
       "original_title": "国土交通省|報道資料|「夜間の運行における安全確保」及び「緊急停車時の適切な対応」等の重要性<br>~大型乗合バスの追突事故から得た教訓~",
-      "last_seen": "2026-12-23T01:58:07+09:00",
+      "last_seen": "2026-12-23T12:24:46+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 6,
@@ -776,7 +776,7 @@
       "published": "2026-12-15",
       "date_source": "article metadata/time",
       "original_title": "枚方市にて市民向けタクシーアプリ使い方講座に参加 | DiDiモビリティジャパン株式会社",
-      "last_seen": "2026-12-23T01:57:22+09:00",
+      "last_seen": "2026-12-23T12:23:59+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -804,7 +804,7 @@
       "published": "2026-12-14",
       "date_source": "dated official listing",
       "original_title": "NearMe、出雲市全域で事前予約型タクシーを本日より運行開始 |株式会社NearMe(ニアミー)",
-      "last_seen": "2026-12-23T01:57:30+09:00",
+      "last_seen": "2026-12-23T12:24:08+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -832,7 +832,7 @@
       "published": "2026-12-14",
       "date_source": "dated official listing",
       "original_title": "NearMe、愛知県でタクシーサービスの運行開始 |株式会社NearMe(ニアミー)",
-      "last_seen": "2026-12-23T01:57:31+09:00",
+      "last_seen": "2026-12-23T12:24:09+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -860,7 +860,7 @@
       "published": "2026-12-14",
       "date_source": "article metadata/time",
       "original_title": "国土交通省|報道資料|第4回 国土交通省自動運転社会実現本部を開催します!",
-      "last_seen": "2026-12-23T01:58:06+09:00",
+      "last_seen": "2026-12-23T12:24:45+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 2,
@@ -888,7 +888,7 @@
       "published": "2026-12-14",
       "date_source": "Apple 日本商店版本发布日期",
       "original_title": "GO タクシーが呼べるアプリ - AI予約・配車・迎車・決済 · 版本 10.6.42",
-      "last_seen": "2026-12-23T01:58:10+09:00",
+      "last_seen": "2026-12-23T12:24:49+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 1,
@@ -908,9 +908,9 @@
         "version": "10.6.42",
         "version_date": "2026-12-14",
         "side": "乘客端",
-        "observed_at": "2026-12-23T01:58:10+09:00",
-        "rating": 4.64491,
-        "rating_count": 920384,
+        "observed_at": "2026-12-23T12:24:49+09:00",
+        "rating": 4.64486,
+        "rating_count": 920867,
         "url": "https://apps.apple.com/jp/app/id1254341709"
       },
       "source_id": "go-app",
@@ -1002,7 +1002,7 @@
       "published": "2026-12-15",
       "date_source": "Apple 日本商店版本发布日期",
       "original_title": "Uber Driver - ドライバー用 · 版本 4.597.10000",
-      "last_seen": "2026-12-23T01:58:10+09:00",
+      "last_seen": "2026-12-23T12:24:50+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 1,
@@ -1022,9 +1022,9 @@
         "version": "4.597.10000",
         "version_date": "2026-12-15",
         "side": "司机端",
-        "observed_at": "2026-12-23T01:58:10+09:00",
-        "rating": 3.84012,
-        "rating_count": 24788,
+        "observed_at": "2026-12-23T12:24:50+09:00",
+        "rating": 3.83967,
+        "rating_count": 24792,
         "url": "https://apps.apple.com/jp/app/id1131342792"
       },
       "source_id": "uber-driver",
@@ -1040,7 +1040,7 @@
       "published": "2026-12-16",
       "date_source": "article metadata/time",
       "original_title": "友達招待キャンペーン増額中! | DiDiモビリティジャパン株式会社",
-      "last_seen": "2026-12-23T01:57:20+09:00",
+      "last_seen": "2026-12-23T12:23:58+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -1068,7 +1068,7 @@
       "published": "2026-12-17",
       "date_source": "dated official listing",
       "original_title": "NearMe、茨城空港で空港送迎サービスを開始 |株式会社NearMe(ニアミー)",
-      "last_seen": "2026-12-23T01:57:29+09:00",
+      "last_seen": "2026-12-23T12:24:07+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 5,
@@ -1093,10 +1093,10 @@
       "url": "https://www.uber.com/jp/ja/newsroom/tsuruoka-partnership",
       "brand": "Uber Japan",
       "source": "Uber 日本新闻室",
-      "published": "2026-12-18",
+      "published": "2026-12-22",
       "date_source": "article metadata/time",
       "original_title": "Uber Japan、鶴岡市の移動ニーズ把握を支援するデータ活用の連携協定を締結",
-      "last_seen": "2026-12-21T11:19:20+09:00",
+      "last_seen": "2026-12-23T12:23:51+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 0,
@@ -1108,13 +1108,14 @@
       "priority": "待评级",
       "ui": "待核",
       "title_zh": "",
-      "revision_count": 0,
+      "revision_count": 1,
       "evidence_kind": "original_page",
-      "body_digest": "a0608b6388abb65266483bef7d2f1959f9bf5387e967007a5ee02c8ed3f12f8b",
+      "body_digest": "49a71abe712c11bf0ea89e8fd5deb7229fe38c2ae8a289ec1c51b5fc6b7df948",
       "source_id": "uber",
       "auto_seen": true,
-      "scan_signature": "2dd1be0ae086f7dd63f6a184f10895fd7cf9f99c93a10077be23d93c17fc82f4",
-      "first_seen": "2026-12-19T11:18:52+09:00"
+      "scan_signature": "cc30a617a20b2fd5a7533e52a1b8b26a2b3a33e2ba202a19b553dda085a33986",
+      "first_seen": "2026-12-19T11:18:52+09:00",
+      "needs_recheck": "原文标题或日期变更；旧分析不可直接用于报告"
     },
     "db3d6e726e0c5bfb2dd48835": {
       "id": "db3d6e726e0c5bfb2dd48835",
@@ -1124,7 +1125,7 @@
       "published": "2026-12-19",
       "date_source": "Apple 日本商店版本发布日期",
       "original_title": "ウーバー Uber Taxi:タクシー配車アプリ · 版本 3.752.10003",
-      "last_seen": "2026-12-23T01:58:10+09:00",
+      "last_seen": "2026-12-23T12:24:50+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 1,
@@ -1144,9 +1145,9 @@
         "version": "3.752.10003",
         "version_date": "2026-12-19",
         "side": "乘客端",
-        "observed_at": "2026-12-23T01:58:10+09:00",
-        "rating": 4.76152,
-        "rating_count": 240275,
+        "observed_at": "2026-12-23T12:24:50+09:00",
+        "rating": 4.76147,
+        "rating_count": 240466,
         "url": "https://apps.apple.com/jp/app/id368677368"
       },
       "source_id": "uber-app",
@@ -1162,7 +1163,7 @@
       "published": "2026-12-21",
       "date_source": "article metadata/time",
       "original_title": "国土交通省|報道資料|第7回国土交通省「交通空白」解消本部を開催します!<br>~「交通空白」解消の道筋と自動運転社会への移行を見据えた取組の方向性を議論~",
-      "last_seen": "2026-12-23T01:58:05+09:00",
+      "last_seen": "2026-12-23T12:24:44+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 2,
@@ -1190,7 +1191,7 @@
       "published": "2026-12-21",
       "date_source": "Apple 日本商店版本发布日期",
       "original_title": "DiDi(ディディ)タクシーが呼べるタクシー配車アプリ · 版本 7.7.24",
-      "last_seen": "2026-12-23T01:58:10+09:00",
+      "last_seen": "2026-12-23T12:24:50+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 1,
@@ -1210,9 +1211,9 @@
         "version": "7.7.24",
         "version_date": "2026-12-21",
         "side": "乘客端",
-        "observed_at": "2026-12-23T01:58:10+09:00",
-        "rating": 4.6803,
-        "rating_count": 121595,
+        "observed_at": "2026-12-23T12:24:50+09:00",
+        "rating": 4.68022,
+        "rating_count": 121606,
         "url": "https://apps.apple.com/jp/app/id1362398401"
       },
       "source_id": "didi-app",
@@ -1228,7 +1229,7 @@
       "published": "2026-12-22",
       "date_source": "article metadata/time",
       "original_title": "タクシーアプリ「S.RIDE」、北海道、愛知、京都、広島限定で乗るたびお得!最大4,500円分ポイントGETキャンペーンを1月1日より開催",
-      "last_seen": "2026-12-23T01:57:11+09:00",
+      "last_seen": "2026-12-23T12:23:48+09:00",
       "origin": "auto",
       "review": "pending",
       "category": 4,
@@ -82562,6 +82563,4067 @@
           ]
         }
       ]
+    },
+    {
+      "at": "2026-12-23T12:25:33+09:00",
+      "start": "2026-12-09",
+      "end": "2026-12-22",
+      "sources": [
+        {
+          "id": "go",
+          "name": "GO 官方公告",
+          "url": "https://go.goinc.jp/news",
+          "group": "核心竞品公告",
+          "method": "html",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 3,
+          "found": 141,
+          "checked": 2,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 2,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://go.goinc.jp/news",
+              "status": "ok",
+              "found": 141,
+              "checked": 2
+            }
+          ]
+        },
+        {
+          "id": "sride",
+          "name": "S.RIDE 官方公告",
+          "url": "https://www.sride.jp/jp/news/",
+          "group": "核心竞品公告",
+          "method": "html",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 2,
+          "found": 73,
+          "checked": 1,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://www.sride.jp/jp/news/",
+              "status": "ok",
+              "found": 73,
+              "checked": 1
+            }
+          ]
+        },
+        {
+          "id": "uber",
+          "name": "Uber 日本新闻室",
+          "url": "https://www.uber.com/jp/ja/newsroom/",
+          "group": "核心竞品公告",
+          "method": "html",
+          "status": "partial",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 3,
+          "found": 17,
+          "checked": 2,
+          "new": 0,
+          "updated": 1,
+          "unchanged": 1,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 2,
+          "errors": [
+            "https://www.uber.com/jp/ja/newsroom/crs-iiyama-2026: article title missing",
+            "https://www.uber.com/jp/ja/newsroom/media-assets: cross-host redirect refused"
+          ],
+          "notes": [
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://www.uber.com/jp/ja/newsroom/",
+              "status": "partial",
+              "found": 17,
+              "checked": 2
+            }
+          ]
+        },
+        {
+          "id": "uber-jp2",
+          "name": "Uber 日本新闻室（日文入口）",
+          "url": "https://www.uber.com/ja-JP/newsroom/",
+          "group": "核心竞品公告",
+          "method": "html",
+          "status": "partial",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "https://www.uber.com/ja-JP/newsroom/: 页面无匹配文章链接：可能是动态页面、地址或选择器变化"
+          ],
+          "notes": [
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://www.uber.com/ja-JP/newsroom/",
+              "status": "failed",
+              "found": 0,
+              "checked": 0
+            }
+          ]
+        },
+        {
+          "id": "didi",
+          "name": "DiDi Japan 官方公告",
+          "url": "https://didimobility.co.jp/info/",
+          "group": "核心竞品公告",
+          "method": "html",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 6,
+          "found": 14,
+          "checked": 4,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 4,
+          "duplicate": 0,
+          "excluded": 1,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://didimobility.co.jp/info/",
+              "status": "ok",
+              "found": 14,
+              "checked": 4
+            }
+          ]
+        },
+        {
+          "id": "nearme",
+          "name": "NearMe 官方新闻",
+          "url": "https://corp.nearme.jp/news/",
+          "group": "核心竞品公告",
+          "method": "html",
+          "status": "partial",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "https://corp.nearme.jp/news/: 页面无匹配文章链接：可能是动态页面、地址或选择器变化"
+          ],
+          "notes": [
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://corp.nearme.jp/news/",
+              "status": "failed",
+              "found": 0,
+              "checked": 0
+            }
+          ]
+        },
+        {
+          "id": "nearme-home",
+          "name": "NearMe 官方首页最新消息",
+          "url": "https://nearme.jp/",
+          "group": "核心竞品公告",
+          "method": "html",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 4,
+          "found": 3,
+          "checked": 3,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://nearme.jp/",
+              "status": "ok",
+              "found": 3,
+              "checked": 3
+            }
+          ]
+        },
+        {
+          "id": "nhk-rss",
+          "name": "NHK 主要新闻 RSS",
+          "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+          "group": "权威日本媒体",
+          "method": "rss",
+          "status": "no_match",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 7,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "RSS 标题及日期只作线索；未抓全文、不绕过付费墙；历史窗口受 feed 保留范围限制。"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "nhk-business",
+          "name": "NHK 经济新闻 RSS",
+          "url": "https://www3.nhk.or.jp/rss/news/cat5.xml",
+          "group": "权威日本媒体",
+          "method": "rss",
+          "status": "no_match",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 86,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "RSS 标题及日期只作线索；未抓全文、不绕过付费墙；历史窗口受 feed 保留范围限制。"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "asahi-rss",
+          "name": "朝日新闻 RSS",
+          "url": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
+          "group": "权威日本媒体",
+          "method": "rss",
+          "status": "no_match",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 40,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "RSS 标题及日期只作线索；未抓全文、不绕过付费墙；历史窗口受 feed 保留范围限制。"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "mainichi-rss",
+          "name": "每日新闻 RSS",
+          "url": "https://mainichi.jp/rss/etc/mainichi-flash.rss",
+          "group": "权威日本媒体",
+          "method": "rss",
+          "status": "no_match",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 20,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "RSS 标题及日期只作线索；未抓全文、不绕过付费墙；历史窗口受 feed 保留范围限制。"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "itmedia-rss",
+          "name": "ITmedia 官方 RSS",
+          "url": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml",
+          "group": "权威日本媒体",
+          "method": "rss",
+          "status": "failed",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "cross-host redirect refused"
+          ],
+          "notes": [],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "kyodo-rss",
+          "name": "共同社英文 RSS",
+          "url": "https://english.kyodonews.net/rss/news.xml",
+          "group": "权威日本媒体",
+          "method": "rss",
+          "status": "failed",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "HTTP 404"
+          ],
+          "notes": [],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "mlit",
+          "name": "国土交通省 物流・自動車公告",
+          "url": "https://www.mlit.go.jp/report/press/jidosya_news.html",
+          "group": "官方政策与监管",
+          "method": "html",
+          "status": "partial",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 13,
+          "found": 27,
+          "checked": 1,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "duplicate": 0,
+          "excluded": 11,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "https://www.mlit.go.jp/report/press/jidosya_news.html: 22 条期内/日期待核链接，限额读取 12 条",
+            "仅公开列表当前可见范围；不保证完整历史或生效日回查。"
+          ],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://www.mlit.go.jp/report/press/jidosya_news.html",
+              "status": "partial",
+              "found": 27,
+              "checked": 1
+            }
+          ]
+        },
+        {
+          "id": "mlit-month",
+          "name": "国土交通省 月度公告归档",
+          "url": "https://www.mlit.go.jp/report/press/index.html",
+          "group": "官方政策与监管",
+          "method": "archive",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 6,
+          "found": 5,
+          "checked": 3,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 3,
+          "duplicate": 0,
+          "excluded": 2,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://www.mlit.go.jp/report/press/houdou202612.html",
+              "status": "ok",
+              "found": 5,
+              "checked": 3
+            }
+          ]
+        },
+        {
+          "id": "jftc",
+          "name": "公平交易委员会年度重要公告",
+          "url": "https://www.jftc.go.jp/houdou/pressrelease/",
+          "group": "官方政策与监管",
+          "method": "archive",
+          "status": "failed",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "https://www.jftc.go.jp/houdou/pressrelease/shuyohodoR8.html: 403 Client Error: Forbidden for url: https://www.jftc.go.jp/robots.txt"
+          ],
+          "notes": [],
+          "requests": 0,
+          "windows": [
+            {
+              "start": "2026-12-09",
+              "end": "2026-12-22",
+              "url": "https://www.jftc.go.jp/houdou/pressrelease/shuyohodoR8.html",
+              "status": "failed",
+              "found": 0,
+              "checked": 0
+            }
+          ]
+        },
+        {
+          "id": "go-app",
+          "name": "GO 乘客端 · 日区 App Store",
+          "url": "https://apps.apple.com/jp/app/id1254341709",
+          "group": "乘客端 / 司机端",
+          "method": "appstore",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 1,
+          "checked": 1,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅当前版本；全球共用App的版本更新不代表日本上线。评分为本次观测。历史版本及实机需补查。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "go-driver",
+          "name": "GO 司机端 · 日区 App Store",
+          "url": "https://apps.apple.com/jp/app/id6476978696",
+          "group": "乘客端 / 司机端",
+          "method": "appstore",
+          "status": "no_match",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 1,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 1,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅当前版本；全球共用App的版本更新不代表日本上线。评分为本次观测。历史版本及实机需补查。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "sride-app",
+          "name": "S.RIDE 乘客端 · 日区 App Store",
+          "url": "https://apps.apple.com/jp/app/id1458325928",
+          "group": "乘客端 / 司机端",
+          "method": "appstore",
+          "status": "no_match",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 1,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 1,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅当前版本；全球共用App的版本更新不代表日本上线。评分为本次观测。历史版本及实机需补查。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "didi-app",
+          "name": "DiDi Japan 乘客端 · 日区 App Store",
+          "url": "https://apps.apple.com/jp/app/id1362398401",
+          "group": "乘客端 / 司机端",
+          "method": "appstore",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 1,
+          "checked": 1,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅当前版本；全球共用App的版本更新不代表日本上线。评分为本次观测。历史版本及实机需补查。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "uber-app",
+          "name": "Uber Japan 乘客端 · 日区 App Store",
+          "url": "https://apps.apple.com/jp/app/id368677368",
+          "group": "乘客端 / 司机端",
+          "method": "appstore",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 1,
+          "checked": 1,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅当前版本；全球共用App的版本更新不代表日本上线。评分为本次观测。历史版本及实机需补查。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "uber-driver",
+          "name": "Uber Japan 司机端 · 日区 App Store",
+          "url": "https://apps.apple.com/jp/app/id1131342792",
+          "group": "乘客端 / 司机端",
+          "method": "appstore",
+          "status": "ok",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 1,
+          "found": 1,
+          "checked": 1,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 1,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "仅当前版本；全球共用App的版本更新不代表日本上线。评分为本次观测。历史版本及实机需补查。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "nikkei",
+          "name": "日本经济新闻",
+          "url": "https://nikkei.com/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "nhk",
+          "name": "NHK 新闻",
+          "url": "https://nhk.or.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "kyodo",
+          "name": "共同通信",
+          "url": "https://kyodonews.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "kyodo47",
+          "name": "共同社 47NEWS",
+          "url": "https://47news.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "asahi",
+          "name": "朝日新闻",
+          "url": "https://asahi.com/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "yomiuri",
+          "name": "读卖新闻",
+          "url": "https://yomiuri.co.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "mainichi",
+          "name": "每日新闻",
+          "url": "https://mainichi.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "jiji",
+          "name": "时事通信",
+          "url": "https://jiji.com/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "sankei",
+          "name": "产经新闻",
+          "url": "https://sankei.com/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "itmedia",
+          "name": "ITmedia",
+          "url": "https://itmedia.co.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "watch",
+          "name": "Impress Watch",
+          "url": "https://watch.impress.co.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "response",
+          "name": "Response 汽车产业",
+          "url": "https://response.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "netdenjd",
+          "name": "日刊汽车新闻",
+          "url": "https://netdenjd.com/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "toyokeizai",
+          "name": "东洋经济",
+          "url": "https://toyokeizai.net/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "reuters",
+          "name": "Reuters 日本",
+          "url": "https://jp.reuters.com/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bloomberg",
+          "name": "Bloomberg 日本",
+          "url": "https://bloomberg.co.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "prtimes",
+          "name": "PR TIMES 企业发布",
+          "url": "https://prtimes.jp/",
+          "group": "权威日本媒体",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "newmo",
+          "name": "newmo · 企业及历史公告",
+          "url": "https://newmo.me/",
+          "group": "核心竞品公告",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "mobi",
+          "name": "mobi · 企业及历史公告",
+          "url": "https://mobi-community.com/",
+          "group": "核心竞品公告",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "go-corp",
+          "name": "GO · 企业及历史公告",
+          "url": "https://goinc.jp/",
+          "group": "核心竞品公告",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "didi-news",
+          "name": "DiDi Japan · 企业及历史公告",
+          "url": "https://didimobility.co.jp/",
+          "group": "核心竞品公告",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "sride-news",
+          "name": "S.RIDE · 企业及历史公告",
+          "url": "https://sride.jp/",
+          "group": "核心竞品公告",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "uber-news",
+          "name": "Uber Japan · 企业及历史公告",
+          "url": "https://uber.com/",
+          "group": "核心竞品公告",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "near-search",
+          "name": "NearMe · 企业及历史公告",
+          "url": "https://nearme.jp/",
+          "group": "核心竞品公告",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "mlit-search",
+          "name": "国土交通省全站",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "jftc-search",
+          "name": "公平交易委员会全站",
+          "url": "https://jftc.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "caa",
+          "name": "消费者厅",
+          "url": "https://caa.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "ppc",
+          "name": "个人信息保护委员会",
+          "url": "https://ppc.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "npa",
+          "name": "警察厅",
+          "url": "https://npa.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-北海道",
+          "name": "北海道运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-東北",
+          "name": "東北运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-関東",
+          "name": "関東运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-北陸信越",
+          "name": "北陸信越运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-中部",
+          "name": "中部运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-近畿",
+          "name": "近畿运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-中国",
+          "name": "中国运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-四国",
+          "name": "四国运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-九州",
+          "name": "九州运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "bureau-沖縄",
+          "name": "沖縄运输局/综合事务局",
+          "url": "https://mlit.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-北海道",
+          "name": "北海道 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-青森",
+          "name": "青森 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-岩手",
+          "name": "岩手 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-宮城",
+          "name": "宮城 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-秋田",
+          "name": "秋田 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-山形",
+          "name": "山形 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-福島",
+          "name": "福島 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-茨城",
+          "name": "茨城 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-栃木",
+          "name": "栃木 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-群馬",
+          "name": "群馬 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-埼玉",
+          "name": "埼玉 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-千葉",
+          "name": "千葉 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-東京",
+          "name": "東京 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-神奈川",
+          "name": "神奈川 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-新潟",
+          "name": "新潟 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-富山",
+          "name": "富山 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-石川",
+          "name": "石川 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-福井",
+          "name": "福井 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-山梨",
+          "name": "山梨 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-長野",
+          "name": "長野 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-岐阜",
+          "name": "岐阜 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-静岡",
+          "name": "静岡 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-愛知",
+          "name": "愛知 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-三重",
+          "name": "三重 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-滋賀",
+          "name": "滋賀 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-京都",
+          "name": "京都 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-大阪",
+          "name": "大阪 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-兵庫",
+          "name": "兵庫 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-奈良",
+          "name": "奈良 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-和歌山",
+          "name": "和歌山 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-鳥取",
+          "name": "鳥取 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-島根",
+          "name": "島根 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-岡山",
+          "name": "岡山 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-広島",
+          "name": "広島 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-山口",
+          "name": "山口 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-徳島",
+          "name": "徳島 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-香川",
+          "name": "香川 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-愛媛",
+          "name": "愛媛 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-高知",
+          "name": "高知 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-福岡",
+          "name": "福岡 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-佐賀",
+          "name": "佐賀 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-長崎",
+          "name": "長崎 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-熊本",
+          "name": "熊本 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-大分",
+          "name": "大分 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-宮崎",
+          "name": "宮崎 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-鹿児島",
+          "name": "鹿児島 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "local-沖縄",
+          "name": "沖縄 · 自治体政策",
+          "url": "https://www.soumu.go.jp/",
+          "group": "官方政策与监管",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "go-help",
+          "name": "GO 乘客端 帮助/手册",
+          "url": "https://support.go.goinc.jp/hc/ja",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "sride-help",
+          "name": "S.RIDE 乘客端 帮助/手册",
+          "url": "https://faq.sride.jp/",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "uber-help",
+          "name": "Uber Japan 双端 帮助/手册",
+          "url": "https://help.uber.com/ja-JP/",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "didi-help",
+          "name": "DiDi Japan 双端 帮助/手册",
+          "url": "https://didimobility.co.jp/",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "go-driver-manual",
+          "name": "GO 司机端 帮助/手册",
+          "url": "https://go.goinc.jp/",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "sride-driver-manual",
+          "name": "S.RIDE 司机端 帮助/手册",
+          "url": "https://www.sride.jp/jp/",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "didi-driver-manual",
+          "name": "DiDi Japan 司机端 帮助/手册",
+          "url": "https://didimobility.co.jp/",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "play",
+          "name": "日区 Google Play 产品与公开评论",
+          "url": "https://play.google.com/store?hl=ja&gl=JP",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "app-discover",
+          "name": "日区 App Store 未确认司机端及版本历史",
+          "url": "https://apps.apple.com/jp/",
+          "group": "乘客端 / 司机端",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "real-ui",
+          "name": "实机 UI/灰度/司机登录后功能",
+          "url": "https://apps.apple.com/jp/",
+          "group": "乘客端 / 司机端",
+          "method": "manual",
+          "status": "manual",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "需要有权限的日本测试账号、实机和脱敏截图；不伪造图证"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "trip",
+          "name": "Trip.com 日本",
+          "url": "https://jp.trip.com/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "klook",
+          "name": "Klook 日本",
+          "url": "https://klook.com/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "kkday",
+          "name": "KKday 日本",
+          "url": "https://kkday.com/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "omio",
+          "name": "Omio 日本",
+          "url": "https://omio.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "haneda",
+          "name": "羽田机场",
+          "url": "https://tokyo-haneda.com/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "narita",
+          "name": "成田机场",
+          "url": "https://narita-airport.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "kansai",
+          "name": "关西机场",
+          "url": "https://kansai-airport.or.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "centrair",
+          "name": "中部机场",
+          "url": "https://centrair.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "fukuoka-air",
+          "name": "福冈机场",
+          "url": "https://fukuoka-airport.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "hokkaido-air",
+          "name": "北海道机场",
+          "url": "https://hokkaido-airports.com/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "hilton",
+          "name": "Hilton 日本合作",
+          "url": "https://hilton.com/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "marriott",
+          "name": "Marriott 日本合作",
+          "url": "https://marriott.com/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "ana",
+          "name": "ANA",
+          "url": "https://ana.co.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "jal",
+          "name": "JAL",
+          "url": "https://jal.co.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "jnto",
+          "name": "JNTO 访日统计",
+          "url": "https://jnto.go.jp/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "kanko",
+          "name": "观光厅",
+          "url": "https://mlit.go.jp/kankocho/",
+          "group": "旅游与合作渠道",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "uber-ir",
+          "name": "Uber IR",
+          "url": "https://investor.uber.com/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "didi-ir",
+          "name": "DiDi Global IR",
+          "url": "https://ir.didiglobal.com/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "softbank-ir",
+          "name": "SoftBank IR",
+          "url": "https://softbank.jp/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "sony-ir",
+          "name": "Sony IR",
+          "url": "https://sony.com/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "dena-ir",
+          "name": "DeNA IR",
+          "url": "https://dena.com/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "nomura",
+          "name": "野村研究所",
+          "url": "https://nri.com/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "mizuho",
+          "name": "瑞穗研究",
+          "url": "https://mizuho-rt.co.jp/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "mufg",
+          "name": "三菱UFJ研究",
+          "url": "https://murc.jp/",
+          "group": "财务股权与研究",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "edinet",
+          "name": "金融厅 EDINET API v2",
+          "url": "https://www.fsa.go.jp/search/20130917.html",
+          "group": "财务股权与研究",
+          "method": "edinet",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 EDINET_API_KEY"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "jpx",
+          "name": "JPX / TDnet 及时披露",
+          "url": "https://www.jpx.co.jp/listing/disclosure/01.html",
+          "group": "财务股权与研究",
+          "method": "manual",
+          "status": "manual",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "官网明确不建议自动爬取；需授权 TDnet API 或人工复核/公司 IR"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "x",
+          "name": "X 公开舆情",
+          "url": "https://x.com/",
+          "group": "舆情与安全",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "kokusen",
+          "name": "国民生活中心",
+          "url": "https://kokusen.go.jp/",
+          "group": "舆情与安全",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "security",
+          "name": "IPA 安全通报",
+          "url": "https://ipa.go.jp/",
+          "group": "舆情与安全",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "media-safety",
+          "name": "新闻安全及舆情复核",
+          "url": "https://nhk.or.jp/",
+          "group": "舆情与安全",
+          "method": "search",
+          "status": "requires_key",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "未设置 BRAVE_SEARCH_API_KEY；本信源未检索"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "research-paid",
+          "name": "授权券商研报及付费原文",
+          "url": "https://www.jpx.co.jp/",
+          "group": "财务股权与研究",
+          "method": "manual",
+          "status": "manual",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [],
+          "notes": [
+            "必须有合法订阅/授权；不能从摘要虚构原文"
+          ],
+          "requests": 0,
+          "windows": []
+        },
+        {
+          "id": "gdelt-taxi",
+          "name": "GDELT · 日本出租车及配车新闻",
+          "url": "https://www.gdeltproject.org/",
+          "group": "权威日本媒体",
+          "method": "gdelt",
+          "status": "failed",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "API HTTP 429"
+          ],
+          "notes": [
+            "Data: The GDELT Project (gdeltproject.org)。仅发现媒体线索，不使用索引时间冒充发布日期，不保证媒体全量。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "gdelt-travel",
+          "name": "GDELT · 日本旅游交通与接驳",
+          "url": "https://www.gdeltproject.org/",
+          "group": "旅游与合作渠道",
+          "method": "gdelt",
+          "status": "failed",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=8)"
+          ],
+          "notes": [
+            "Data: The GDELT Project (gdeltproject.org)。仅发现媒体线索，不使用索引时间冒充发布日期，不保证媒体全量。"
+          ],
+          "requests": 1,
+          "windows": []
+        },
+        {
+          "id": "gdelt-policy",
+          "name": "GDELT · 日本地方交通及监管",
+          "url": "https://www.gdeltproject.org/",
+          "group": "官方政策与监管",
+          "method": "gdelt",
+          "status": "failed",
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "fetched": 0,
+          "found": 0,
+          "checked": 0,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 0,
+          "duplicate": 0,
+          "excluded": 0,
+          "undated": 0,
+          "leads": 0,
+          "errors": [
+            "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=8)"
+          ],
+          "notes": [
+            "Data: The GDELT Project (gdeltproject.org)。仅发现媒体线索，不使用索引时间冒充发布日期，不保证媒体全量。"
+          ],
+          "requests": 1,
+          "windows": []
+        }
+      ]
     }
   ],
   "leads": {
@@ -82748,7 +86810,7 @@
       "kind": "列表发现，原文未成功读取",
       "publication_date": "",
       "review": "pending",
-      "last_seen": "2026-12-23T01:57:16+09:00"
+      "last_seen": "2026-12-23T12:23:54+09:00"
     },
     "0624cd6c1eff8e6f2f293b4d": {
       "id": "0624cd6c1eff8e6f2f293b4d",
@@ -82818,7 +86880,7 @@
       "kind": "列表发现，原文未成功读取",
       "publication_date": "",
       "review": "pending",
-      "last_seen": "2026-12-23T01:57:14+09:00"
+      "last_seen": "2026-12-23T12:23:52+09:00"
     }
   },
   "app_snapshots": {
@@ -82828,9 +86890,9 @@
       "version": "10.6.42",
       "version_date": "2026-12-14",
       "side": "乘客端",
-      "observed_at": "2026-12-23T01:58:10+09:00",
-      "rating": 4.64491,
-      "rating_count": 920384,
+      "observed_at": "2026-12-23T12:24:49+09:00",
+      "rating": 4.64486,
+      "rating_count": 920867,
       "url": "https://apps.apple.com/jp/app/id1254341709"
     },
     "go-driver": {
@@ -82839,9 +86901,9 @@
       "version": "1.31.1",
       "version_date": "2026-11-24",
       "side": "司机端",
-      "observed_at": "2026-12-23T01:58:10+09:00",
-      "rating": 1.91139,
-      "rating_count": 79,
+      "observed_at": "2026-12-23T12:24:49+09:00",
+      "rating": 1.95,
+      "rating_count": 80,
       "url": "https://apps.apple.com/jp/app/id6476978696"
     },
     "sride-app": {
@@ -82850,9 +86912,9 @@
       "version": "21.4.0",
       "version_date": "2026-11-30",
       "side": "乘客端",
-      "observed_at": "2026-12-23T01:58:10+09:00",
-      "rating": 4.64609,
-      "rating_count": 55177,
+      "observed_at": "2026-12-23T12:24:49+09:00",
+      "rating": 4.64588,
+      "rating_count": 55227,
       "url": "https://apps.apple.com/jp/app/id1458325928"
     },
     "didi-app": {
@@ -82861,9 +86923,9 @@
       "version": "7.7.24",
       "version_date": "2026-12-21",
       "side": "乘客端",
-      "observed_at": "2026-12-23T01:58:10+09:00",
-      "rating": 4.6803,
-      "rating_count": 121595,
+      "observed_at": "2026-12-23T12:24:50+09:00",
+      "rating": 4.68022,
+      "rating_count": 121606,
       "url": "https://apps.apple.com/jp/app/id1362398401"
     },
     "uber-app": {
@@ -82872,9 +86934,9 @@
       "version": "3.752.10003",
       "version_date": "2026-12-19",
       "side": "乘客端",
-      "observed_at": "2026-12-23T01:58:10+09:00",
-      "rating": 4.76152,
-      "rating_count": 240275,
+      "observed_at": "2026-12-23T12:24:50+09:00",
+      "rating": 4.76147,
+      "rating_count": 240466,
       "url": "https://apps.apple.com/jp/app/id368677368"
     },
     "uber-driver": {
@@ -82883,9 +86945,9 @@
       "version": "4.597.10000",
       "version_date": "2026-12-15",
       "side": "司机端",
-      "observed_at": "2026-12-23T01:58:10+09:00",
-      "rating": 3.84012,
-      "rating_count": 24788,
+      "observed_at": "2026-12-23T12:24:50+09:00",
+      "rating": 3.83967,
+      "rating_count": 24792,
       "url": "https://apps.apple.com/jp/app/id1131342792"
     }
   },
@@ -82924,7 +86986,7 @@
           "checked": 2
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "sride": {
       "id": "sride",
@@ -82938,9 +87000,9 @@
       "fetched": 2,
       "found": 73,
       "checked": 1,
-      "new": 1,
+      "new": 0,
       "updated": 0,
-      "unchanged": 0,
+      "unchanged": 1,
       "duplicate": 0,
       "excluded": 0,
       "undated": 0,
@@ -82960,7 +87022,7 @@
           "checked": 1
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "uber": {
       "id": "uber",
@@ -82971,11 +87033,11 @@
       "status": "partial",
       "start": "2026-12-09",
       "end": "2026-12-22",
-      "fetched": 2,
+      "fetched": 3,
       "found": 17,
-      "checked": 1,
+      "checked": 2,
       "new": 0,
-      "updated": 0,
+      "updated": 1,
       "unchanged": 1,
       "duplicate": 0,
       "excluded": 0,
@@ -82996,10 +87058,10 @@
           "url": "https://www.uber.com/jp/ja/newsroom/",
           "status": "partial",
           "found": 17,
-          "checked": 1
+          "checked": 2
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "uber-jp2": {
       "id": "uber-jp2",
@@ -83037,7 +87099,7 @@
           "checked": 0
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "didi": {
       "id": "didi",
@@ -83073,7 +87135,7 @@
           "checked": 4
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "nearme": {
       "id": "nearme",
@@ -83111,7 +87173,7 @@
           "checked": 0
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "nearme-home": {
       "id": "nearme-home",
@@ -83147,7 +87209,7 @@
           "checked": 3
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "nhk-rss": {
       "id": "nhk-rss",
@@ -83174,7 +87236,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "nhk-business": {
       "id": "nhk-business",
@@ -83201,7 +87263,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "asahi-rss": {
       "id": "asahi-rss",
@@ -83228,7 +87290,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mainichi-rss": {
       "id": "mainichi-rss",
@@ -83255,7 +87317,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "itmedia-rss": {
       "id": "itmedia-rss",
@@ -83282,7 +87344,7 @@
       "notes": [],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "kyodo-rss": {
       "id": "kyodo-rss",
@@ -83309,7 +87371,7 @@
       "notes": [],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mlit": {
       "id": "mlit",
@@ -83346,7 +87408,7 @@
           "checked": 1
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mlit-month": {
       "id": "mlit-month",
@@ -83380,7 +87442,7 @@
           "checked": 3
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "jftc": {
       "id": "jftc",
@@ -83416,7 +87478,7 @@
           "checked": 0
         }
       ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "go-app": {
       "id": "go-app",
@@ -83443,7 +87505,7 @@
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "go-driver": {
       "id": "go-driver",
@@ -83470,7 +87532,7 @@
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "sride-app": {
       "id": "sride-app",
@@ -83497,7 +87559,7 @@
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "didi-app": {
       "id": "didi-app",
@@ -83524,7 +87586,7 @@
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "uber-app": {
       "id": "uber-app",
@@ -83551,7 +87613,7 @@
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "uber-driver": {
       "id": "uber-driver",
@@ -83578,7 +87640,7 @@
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "nikkei": {
       "id": "nikkei",
@@ -83605,7 +87667,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "nhk": {
       "id": "nhk",
@@ -83632,7 +87694,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "kyodo": {
       "id": "kyodo",
@@ -83659,7 +87721,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "kyodo47": {
       "id": "kyodo47",
@@ -83686,7 +87748,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "asahi": {
       "id": "asahi",
@@ -83713,7 +87775,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "yomiuri": {
       "id": "yomiuri",
@@ -83740,7 +87802,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mainichi": {
       "id": "mainichi",
@@ -83767,7 +87829,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "jiji": {
       "id": "jiji",
@@ -83794,7 +87856,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "sankei": {
       "id": "sankei",
@@ -83821,7 +87883,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "itmedia": {
       "id": "itmedia",
@@ -83848,7 +87910,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "watch": {
       "id": "watch",
@@ -83875,7 +87937,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "response": {
       "id": "response",
@@ -83902,7 +87964,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "netdenjd": {
       "id": "netdenjd",
@@ -83929,7 +87991,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "toyokeizai": {
       "id": "toyokeizai",
@@ -83956,7 +88018,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "reuters": {
       "id": "reuters",
@@ -83983,7 +88045,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bloomberg": {
       "id": "bloomberg",
@@ -84010,7 +88072,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "prtimes": {
       "id": "prtimes",
@@ -84037,7 +88099,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "newmo": {
       "id": "newmo",
@@ -84064,7 +88126,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mobi": {
       "id": "mobi",
@@ -84091,7 +88153,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "go-corp": {
       "id": "go-corp",
@@ -84118,7 +88180,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "didi-news": {
       "id": "didi-news",
@@ -84145,7 +88207,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "sride-news": {
       "id": "sride-news",
@@ -84172,7 +88234,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "uber-news": {
       "id": "uber-news",
@@ -84199,7 +88261,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "near-search": {
       "id": "near-search",
@@ -84226,7 +88288,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mlit-search": {
       "id": "mlit-search",
@@ -84253,7 +88315,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "jftc-search": {
       "id": "jftc-search",
@@ -84280,7 +88342,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "caa": {
       "id": "caa",
@@ -84307,7 +88369,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "ppc": {
       "id": "ppc",
@@ -84334,7 +88396,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "npa": {
       "id": "npa",
@@ -84361,7 +88423,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-北海道": {
       "id": "bureau-北海道",
@@ -84388,7 +88450,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-東北": {
       "id": "bureau-東北",
@@ -84415,7 +88477,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-関東": {
       "id": "bureau-関東",
@@ -84442,7 +88504,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-北陸信越": {
       "id": "bureau-北陸信越",
@@ -84469,7 +88531,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-中部": {
       "id": "bureau-中部",
@@ -84496,7 +88558,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-近畿": {
       "id": "bureau-近畿",
@@ -84523,7 +88585,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-中国": {
       "id": "bureau-中国",
@@ -84550,7 +88612,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-四国": {
       "id": "bureau-四国",
@@ -84577,7 +88639,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-九州": {
       "id": "bureau-九州",
@@ -84604,7 +88666,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "bureau-沖縄": {
       "id": "bureau-沖縄",
@@ -84631,7 +88693,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-北海道": {
       "id": "local-北海道",
@@ -84658,7 +88720,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-青森": {
       "id": "local-青森",
@@ -84685,7 +88747,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-岩手": {
       "id": "local-岩手",
@@ -84712,7 +88774,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-宮城": {
       "id": "local-宮城",
@@ -84739,7 +88801,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-秋田": {
       "id": "local-秋田",
@@ -84766,7 +88828,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-山形": {
       "id": "local-山形",
@@ -84793,7 +88855,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-福島": {
       "id": "local-福島",
@@ -84820,7 +88882,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-茨城": {
       "id": "local-茨城",
@@ -84847,7 +88909,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-栃木": {
       "id": "local-栃木",
@@ -84874,7 +88936,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-群馬": {
       "id": "local-群馬",
@@ -84901,7 +88963,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-埼玉": {
       "id": "local-埼玉",
@@ -84928,7 +88990,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-千葉": {
       "id": "local-千葉",
@@ -84955,7 +89017,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-東京": {
       "id": "local-東京",
@@ -84982,7 +89044,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-神奈川": {
       "id": "local-神奈川",
@@ -85009,7 +89071,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-新潟": {
       "id": "local-新潟",
@@ -85036,7 +89098,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-富山": {
       "id": "local-富山",
@@ -85063,7 +89125,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-石川": {
       "id": "local-石川",
@@ -85090,7 +89152,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-福井": {
       "id": "local-福井",
@@ -85117,7 +89179,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-山梨": {
       "id": "local-山梨",
@@ -85144,7 +89206,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-長野": {
       "id": "local-長野",
@@ -85171,7 +89233,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-岐阜": {
       "id": "local-岐阜",
@@ -85198,7 +89260,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-静岡": {
       "id": "local-静岡",
@@ -85225,7 +89287,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-愛知": {
       "id": "local-愛知",
@@ -85252,7 +89314,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-三重": {
       "id": "local-三重",
@@ -85279,7 +89341,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-滋賀": {
       "id": "local-滋賀",
@@ -85306,7 +89368,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-京都": {
       "id": "local-京都",
@@ -85333,7 +89395,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-大阪": {
       "id": "local-大阪",
@@ -85360,7 +89422,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-兵庫": {
       "id": "local-兵庫",
@@ -85387,7 +89449,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-奈良": {
       "id": "local-奈良",
@@ -85414,7 +89476,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-和歌山": {
       "id": "local-和歌山",
@@ -85441,7 +89503,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-鳥取": {
       "id": "local-鳥取",
@@ -85468,7 +89530,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-島根": {
       "id": "local-島根",
@@ -85495,7 +89557,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-岡山": {
       "id": "local-岡山",
@@ -85522,7 +89584,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-広島": {
       "id": "local-広島",
@@ -85549,7 +89611,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-山口": {
       "id": "local-山口",
@@ -85576,7 +89638,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-徳島": {
       "id": "local-徳島",
@@ -85603,7 +89665,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-香川": {
       "id": "local-香川",
@@ -85630,7 +89692,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-愛媛": {
       "id": "local-愛媛",
@@ -85657,7 +89719,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-高知": {
       "id": "local-高知",
@@ -85684,7 +89746,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-福岡": {
       "id": "local-福岡",
@@ -85711,7 +89773,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-佐賀": {
       "id": "local-佐賀",
@@ -85738,7 +89800,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-長崎": {
       "id": "local-長崎",
@@ -85765,7 +89827,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-熊本": {
       "id": "local-熊本",
@@ -85792,7 +89854,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-大分": {
       "id": "local-大分",
@@ -85819,7 +89881,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-宮崎": {
       "id": "local-宮崎",
@@ -85846,7 +89908,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-鹿児島": {
       "id": "local-鹿児島",
@@ -85873,7 +89935,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "local-沖縄": {
       "id": "local-沖縄",
@@ -85900,7 +89962,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "go-help": {
       "id": "go-help",
@@ -85927,7 +89989,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "sride-help": {
       "id": "sride-help",
@@ -85954,7 +90016,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "uber-help": {
       "id": "uber-help",
@@ -85981,7 +90043,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "didi-help": {
       "id": "didi-help",
@@ -86008,7 +90070,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "go-driver-manual": {
       "id": "go-driver-manual",
@@ -86035,7 +90097,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "sride-driver-manual": {
       "id": "sride-driver-manual",
@@ -86062,7 +90124,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "didi-driver-manual": {
       "id": "didi-driver-manual",
@@ -86089,7 +90151,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "play": {
       "id": "play",
@@ -86116,7 +90178,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "app-discover": {
       "id": "app-discover",
@@ -86143,7 +90205,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "real-ui": {
       "id": "real-ui",
@@ -86170,7 +90232,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "trip": {
       "id": "trip",
@@ -86197,7 +90259,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "klook": {
       "id": "klook",
@@ -86224,7 +90286,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "kkday": {
       "id": "kkday",
@@ -86251,7 +90313,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "omio": {
       "id": "omio",
@@ -86278,7 +90340,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "haneda": {
       "id": "haneda",
@@ -86305,7 +90367,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "narita": {
       "id": "narita",
@@ -86332,7 +90394,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "kansai": {
       "id": "kansai",
@@ -86359,7 +90421,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "centrair": {
       "id": "centrair",
@@ -86386,7 +90448,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "fukuoka-air": {
       "id": "fukuoka-air",
@@ -86413,7 +90475,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "hokkaido-air": {
       "id": "hokkaido-air",
@@ -86440,7 +90502,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "hilton": {
       "id": "hilton",
@@ -86467,7 +90529,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "marriott": {
       "id": "marriott",
@@ -86494,7 +90556,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "ana": {
       "id": "ana",
@@ -86521,7 +90583,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "jal": {
       "id": "jal",
@@ -86548,7 +90610,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "jnto": {
       "id": "jnto",
@@ -86575,7 +90637,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "kanko": {
       "id": "kanko",
@@ -86602,7 +90664,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "uber-ir": {
       "id": "uber-ir",
@@ -86629,7 +90691,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "didi-ir": {
       "id": "didi-ir",
@@ -86656,7 +90718,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "softbank-ir": {
       "id": "softbank-ir",
@@ -86683,7 +90745,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "sony-ir": {
       "id": "sony-ir",
@@ -86710,7 +90772,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "dena-ir": {
       "id": "dena-ir",
@@ -86737,7 +90799,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "nomura": {
       "id": "nomura",
@@ -86764,7 +90826,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mizuho": {
       "id": "mizuho",
@@ -86791,7 +90853,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "mufg": {
       "id": "mufg",
@@ -86818,7 +90880,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "edinet": {
       "id": "edinet",
@@ -86845,7 +90907,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "jpx": {
       "id": "jpx",
@@ -86872,7 +90934,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "x": {
       "id": "x",
@@ -86899,7 +90961,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "kokusen": {
       "id": "kokusen",
@@ -86926,7 +90988,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "security": {
       "id": "security",
@@ -86953,7 +91015,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "media-safety": {
       "id": "media-safety",
@@ -86980,7 +91042,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "research-paid": {
       "id": "research-paid",
@@ -87007,7 +91069,7 @@
       ],
       "requests": 0,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "gdelt-taxi": {
       "id": "gdelt-taxi",
@@ -87029,14 +91091,14 @@
       "undated": 0,
       "leads": 0,
       "errors": [
-        "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=8)"
+        "API HTTP 429"
       ],
       "notes": [
         "Data: The GDELT Project (gdeltproject.org)。仅发现媒体线索，不使用索引时间冒充发布日期，不保证媒体全量。"
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "gdelt-travel": {
       "id": "gdelt-travel",
@@ -87065,7 +91127,7 @@
       ],
       "requests": 1,
       "windows": [],
-      "at": "2026-12-23T01:58:56+09:00"
+      "at": "2026-12-23T12:25:33+09:00"
     },
     "gdelt-policy": {
       "id": "gdelt-policy",
@@ -87073,10 +91135,10 @@
       "url": "https://www.gdeltproject.org/",
       "group": "官方政策与监管",
       "method": "gdelt",
-      "status": "no_match",
+      "status": "failed",
       "start": "2026-12-09",
       "end": "2026-12-22",
-      "fetched": 1,
+      "fetched": 0,
       "found": 0,
       "checked": 0,
       "new": 0,
@@ -87086,21 +91148,15 @@
       "excluded": 0,
       "undated": 0,
       "leads": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=8)"
+      ],
       "notes": [
         "Data: The GDELT Project (gdeltproject.org)。仅发现媒体线索，不使用索引时间冒充发布日期，不保证媒体全量。"
       ],
       "requests": 1,
-      "windows": [
-        {
-          "start": "2026-12-09",
-          "end": "2026-12-22",
-          "status": "no_match",
-          "found": 0,
-          "checked": 0
-        }
-      ],
-      "at": "2026-12-23T01:58:56+09:00"
+      "windows": [],
+      "at": "2026-12-23T12:25:33+09:00"
     }
   },
   "search_cursor": 0
